@@ -16,14 +16,6 @@
     
 ---
 
-<p align="center">
-  <a href="https://github.com/oakoudad/badge42">
-    <img src="https://badge.mediaplus.ma/kettlebells/rsebasti?1337Badge=off&UM6P=off" alt="rsebasti's 42 stats" />
-  </a>
-</p>
-
----
-
 <h2>🚀 My 42 Projects:</h2>
 
 | Project | Description | Status |
